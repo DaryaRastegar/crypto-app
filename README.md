@@ -1,9 +1,29 @@
-# React + Vite
+# Crypto Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app that lists cryptocurrency coins with their current prices, and shows a line chart of the price detail for a selected coin.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-# crypto-app
+- List of coins with their current price
+- Line chart showing the price detail for a selected coin
+- Loading indicators while data is being fetched
+
+## Built with
+
+- React 18
+- Vite 4
+- Recharts for the price chart
+- react-loader-spinner for loading states
+
+## Running locally
+
+```bash
+npm install
+npm run dev
+```
+
+Vite serves the app on http://localhost:5173 by default.
+
+## About
+
+Built by Darya Rastegar while learning React. More of my work: https://github.com/DaryaRastegar
