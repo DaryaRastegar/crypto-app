@@ -1,4 +1,4 @@
-import HomePage from './components/templates/homePage'
+import HomePage from './components/templates/HomePage'
 import LayOuts from './layouts/LayOuts'
 
 function App() {
