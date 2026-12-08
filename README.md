@@ -2,6 +2,10 @@
 
 A React app that lists cryptocurrency coins with their current prices, and shows a line chart of the price detail for a selected coin.
 
+**Live demo:** https://daryarastegar.github.io/crypto-app/ (live prices from the CoinGecko API).
+
+Deployed to GitHub Pages by a GitHub Actions workflow (`.github/workflows/deploy.yml`) on every push to `main`.
+
 ## Features
 
 - List of coins with their current price
